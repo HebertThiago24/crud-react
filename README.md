@@ -1,4 +1,3 @@
-# crud-react
 # 🚀 CRUD React
 
 Projeto de CRUD desenvolvido com React + Tailwind CSS.
@@ -22,3 +21,4 @@ Projeto de CRUD desenvolvido com React + Tailwind CSS.
 ```bash
 npm install
 npm run dev
+```
